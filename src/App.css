@@ -1,0 +1,87 @@
+.container {
+  background-color: #05050a;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  user-select: none;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+.inner-wrapper {
+  position: relative;
+  height: 100%;
+  width: 100%;
+}
+
+.logo-container {
+  height: 111%;
+  width: max-content;
+}
+
+@media (min-width: 600px) {
+  .logo-container {
+    width: 100%;
+  }
+}
+
+@keyframes windowGlow {
+  0% {
+    transform: scale(0.99);
+  }
+
+  100% {
+    filter: brightness(1.3) saturate(1.8);
+    transform: scale(1);
+  }
+}
+
+.logo-img {
+  width: 100%;
+  height: 100%;
+  animation: windowGlow 7s forwards;
+  transition: filter 0.3s ease;
+  object-fit: contain;
+  will-change: filter, opacity, transform;
+  pointer-events: none;
+}
+
+.timer-wrapper {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  /* border: 2px solid red; */
+}
+
+.time-block,
+.separator {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-transform: uppercase;
+}
+
+.time-block span,
+.separator span {
+  background: linear-gradient(180deg, #6f8d5d 10%, #799646 42%, #335530 75%);
+  animation: windowGlow 7s forwards;
+  background-clip: none;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+  text-shadow: 0 0 10px #dcf3c6, 0 0 20px #a4ff44;
+}
+
+.loading {
+  color: #555;
+  letter-spacing: 1px;
+}
