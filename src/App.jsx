@@ -3,7 +3,7 @@ import "./App.css";
 import back from "./public/back2.png";
 import backw from "./public/back.jpg";
 
-const TARGET_DATE = new Date("2026-12-18T10:00:00").getTime();
+const TARGET_DATE = new Date("2026-12-17T10:00:00").getTime();
 
 function App() {
   const [timeLeft, setTimeLeft] = useState(null);
@@ -148,6 +148,7 @@ function App() {
     if (imgRef.current) resizeObserver.observe(imgRef.current);
     if (containerRef.current) resizeObserver.observe(containerRef.current);
 
+    window.addEventListener("DOMContentLoaded", updateLayout);
     window.addEventListener("resize", updateLayout);
 
     return () => {
