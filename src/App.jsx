@@ -3,7 +3,7 @@ import "./App.css";
 import back from "./public/back2.png";
 import backw from "./public/back.jpg";
 
-const TARGET_DATE = new Date("2026-12-17T13:00:00").getTime();
+const TARGET_DATE = new Date("2026-12-17T11:00:00").getTime();
 
 function App() {
   const [timeLeft, setTimeLeft] = useState(null);
